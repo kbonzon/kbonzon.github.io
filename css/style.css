@@ -540,6 +540,20 @@ section { padding: 20px 0; }
 .calc-table.left th, .calc-table.left td { text-align: left; vertical-align: top; }
 .chip { text-transform: capitalize; margin-bottom: 4px; }
 
+.src-out {
+  display: inline-block;
+  font-size: 0.72em;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--yellow-deep);
+  background: var(--yellow-soft);
+  border: 1px solid var(--yellow);
+  padding: 0 6px;
+  border-radius: 6px;
+  vertical-align: 1px;
+}
+
 .summary-list { margin: 8px 0 0; padding-left: 20px; }
 .summary-list li + li { margin-top: 6px; }
 

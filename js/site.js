@@ -24,6 +24,18 @@ window.BUILDS = [
     title: "Build 4",
     subtitle: "Bastiat and Mill",
     href: "build-4.html"
+  },
+  {
+    num: 5,
+    title: "Build 5",
+    subtitle: "Karl Marx",
+    href: "build-5.html"
+  },
+  {
+    num: 6,
+    title: "Build 6",
+    subtitle: "The Marginalists",
+    href: "build-6.html"
   }
 ];
 

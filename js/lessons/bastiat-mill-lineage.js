@@ -6,7 +6,7 @@
   // "What did he do with it?" questions share one fixed set of answers.
   const V = ["Kept it", "Extended it", "Changed it", "Rejected it"];
   const verdict = (prompt, answer, explain) => ({ type: "choice", prompt, options: V, answer: V.indexOf(answer), keepOrder: true, explain });
-  const pick = (prompt, options, answer, explain) => ({ type: "choice", prompt, options, answer: options.indexOf(answer), keepOrder: true, explain });
+  const pick = (prompt, options, answer, explain) => ({ type: "choice", prompt, options, answer: options.indexOf(answer), explain });
   const WHO = ["Bastiat", "Mill", "Both"];
 
   // ---------- Bastiat's "law" of shares (p. 185) ----------
