@@ -20,6 +20,14 @@ js/lessons/bentham-say-senior.js   Build 3 lessons + comparison quiz (textbook c
 build-4.html             Build 4: Bastiat and Mill
 js/lessons/bastiat-mill-lineage.js Build 4, Game 1: lineage of ideas (textbook ch. 8)
 js/lessons/bastiat-mill-duel.js    Build 4, Game 2: Bastiat or Mill? head-to-head (textbook ch. 8)
+build-5.html             Build 5: Karl Marx
+js/lessons/marx-life.js            Build 5, Game 1: life, dates, and verdicts on earlier economists (ch. 9)
+js/lessons/marx-model.js           Build 5, Game 2: value, surplus value, profit rate, transformation (ch. 9)
+js/lessons/marx-motion.js          Build 5, Game 3: primitive accumulation, concentration, crises, alienation (ch. 9)
+build-6.html             Build 6: The Marginalists (Jevons, Menger, Walras)
+js/lessons/marginalists-triumph.js Build 6, Game 1: who they were and what they did with Bentham (ch. 10)
+js/lessons/marginal-utility.js     Build 6, Game 2: Table 10.1, Menger's and Jevons's rules, Bentham vs. Jevons (ch. 10)
+js/lessons/walras-equilibrium.js   Build 6, Game 3: counting equations, Walras's law, tâtonnement (ch. 10)
 ```
 
 ## Cache tags

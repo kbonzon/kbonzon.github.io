@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build 6: The Marginalists · Abigail Bonzon</title>
+  <meta name="description" content="Three games on Jevons, Menger, and Walras: the triumph of utilitarianism, marginal utility, and general equilibrium.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">AB</span>History of Economic Thought</a>
+      <nav class="nav" id="site-nav" aria-label="Projects"></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <p class="pill"><span class="dot"></span>Build 6</p>
+      <h1>The Marginalists: Jevons, Menger, and Walras</h1>
+      <p class="sub">In 1871–1874, three economists working independently gave Bentham’s utilitarianism a new mathematical form: diminishing marginal utility. Hunt calls it “the triumph of utilitarianism,” and argues it changed the theory’s form but not its content.</p>
+      <div class="note">
+        <strong>Three games.</strong> <b>Game 1</b> covers who they were, when they wrote, and what each kept or dropped from Bentham. <b>Game 2</b> works through marginal utility by hand with Menger’s own table. <b>Game 3</b> builds Walras’s general equilibrium and tests whether markets find it. Page numbers refer to Hunt &amp; Lautzenheiser, Chapter 10. Numbers labeled “our illustration” are made up for practice; facts marked <span class="src-out">outside textbook</span> are not in Hunt, so check them against a second source.
+      </div>
+      <div class="btn-row" style="margin-top:16px">
+        <a class="btn" href="#game1">Game 1: Triumph of Utilitarianism</a>
+        <a class="btn ghost" href="#game2">Game 2: Marginal Utility Lab</a>
+        <a class="btn ghost" href="#game3">Game 3: General Equilibrium</a>
+      </div>
+    </div>
+
+    <section id="game1">
+      <h2 class="section-title">Game 1: The Triumph of Utilitarianism</h2>
+      <div id="lab1" aria-live="polite"></div>
+    </section>
+
+    <section id="game2">
+      <h2 class="section-title">Game 2: The Marginal Utility Lab</h2>
+      <div id="lab2" aria-live="polite"></div>
+    </section>
+
+    <section id="game3">
+      <h2 class="section-title">Game 3: Walras’s General Equilibrium</h2>
+      <div id="lab3" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">Content based on Chapter 10 (“The Triumph of Utilitarianism: The Economics of Jevons, Menger, and Walras,” pp. 247–283) of Hunt &amp; Lautzenheiser, <em>History of Economic Thought</em>.</div>
+  </footer>
+
+  <script src="js/site.js?v=6"></script>
+  <script src="js/lab.js?v=6"></script>
+  <script src="js/lessons/marginalists-triumph.js?v=6"></script>
+  <script src="js/lessons/marginal-utility.js?v=6"></script>
+  <script src="js/lessons/walras-equilibrium.js?v=6"></script>
+  <script>
+    LAB.start("#lab1", window.MARG_TRIUMPH, "marg-triumph", {
+      eyebrow: "Six lessons · about 10 minutes each",
+      heading: "Who were the marginalists?",
+      intro: "Dates and setting first, then each thinker, then what they did with Bentham’s ideas."
+    });
+    LAB.start("#lab2", window.MARG_UTILITY, "marg-utility", {
+      eyebrow: "Six lessons · work the numbers",
+      heading: "Utility at the margin",
+      intro: "From Menger’s table to Jevons’s rule, Bentham’s egalitarian sum, and the theory of prices and incomes."
+    });
+    LAB.start("#lab3", window.WALRAS_GE, "walras-ge", {
+      eyebrow: "Five lessons · about 10 minutes each",
+      heading: "Can every market clear at once?",
+      intro: "Count Walras’s equations, read the Appendix diagram, run the crier, and weigh Hunt’s verdict."
+    });
+  </script>
+</body>
+</html>

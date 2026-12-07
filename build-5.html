@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build 5: Karl Marx · Abigail Bonzon</title>
+  <meta name="description" content="Three games on Karl Marx: his life and works, the surplus value model, and capitalism's laws of motion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">AB</span>History of Economic Thought</a>
+      <nav class="nav" id="site-nav" aria-label="Projects"></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <p class="pill"><span class="dot"></span>Build 5</p>
+      <h1>Karl Marx</h1>
+      <p class="sub">Marx (1818–1883) took Smith’s and Ricardo’s labor theory of value and turned it into an explanation of where profit comes from, and why capitalism moves the way it does.</p>
+      <div class="note">
+        <strong>Three games.</strong> <b>Game 1</b> covers his life, key dates, and his verdicts on earlier economists. <b>Game 2</b> works through his model of surplus value and profit, with numbers. <b>Game 3</b> follows capitalism’s “laws of motion.” Page numbers refer to Hunt &amp; Lautzenheiser, Chapter 9. Facts marked <span class="src-out">outside textbook</span> are not in Hunt, so check them against a second source.
+      </div>
+      <div class="btn-row" style="margin-top:16px">
+        <a class="btn" href="#game1">Game 1: Life &amp; Works</a>
+        <a class="btn ghost" href="#game2">Game 2: Surplus Value Machine</a>
+        <a class="btn ghost" href="#game3">Game 3: Laws of Motion</a>
+      </div>
+    </div>
+
+    <section id="game1">
+      <h2 class="section-title">Game 1: Life &amp; Works</h2>
+      <div id="lab1" aria-live="polite"></div>
+    </section>
+
+    <section id="game2">
+      <h2 class="section-title">Game 2: Inside the Surplus Value Machine</h2>
+      <div id="lab2" aria-live="polite"></div>
+    </section>
+
+    <section id="game3">
+      <h2 class="section-title">Game 3: Capitalism’s Laws of Motion</h2>
+      <div id="lab3" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">Content based on Chapter 9 (“Karl Marx,” pp. 202–244) of Hunt &amp; Lautzenheiser, <em>History of Economic Thought</em>.</div>
+  </footer>
+
+  <script src="js/site.js?v=6"></script>
+  <script src="js/lab.js?v=6"></script>
+  <script src="js/lessons/marx-life.js?v=6"></script>
+  <script src="js/lessons/marx-model.js?v=6"></script>
+  <script src="js/lessons/marx-motion.js?v=6"></script>
+  <script>
+    LAB.start("#lab1", window.MARX_LIFE, "marx-life", {
+      eyebrow: "Three lessons · about 10 minutes each",
+      heading: "Who was Karl Marx?",
+      intro: "Key dates first, then what Marx thought of the economists you’ve already studied."
+    });
+    LAB.start("#lab2", window.MARX_MODEL, "marx-model", {
+      eyebrow: "Five lessons · work the numbers",
+      heading: "Where does profit come from?",
+      intro: "Follow Marx from a single commodity to the rate of profit and the transformation problem, one calculation at a time."
+    });
+    LAB.start("#lab3", window.MARX_MOTION, "marx-motion", {
+      eyebrow: "Four lessons · about 10 minutes each",
+      heading: "How capitalism moves",
+      intro: "How capitalism began, why it concentrates, how crises unfold, and what it does to workers."
+    });
+  </script>
+</body>
+</html>
